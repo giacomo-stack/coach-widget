@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-15T11:34:29Z",
+  "today": {
+    "date": "2026-12-15",
+    "name": "Sprint D16 · 50' 75% FTP + 20' 80% FTP",
+    "desc": "50' al 75% FTP e subito 20' all'80%, con riscaldamento a gradini e 10' di defaticamento.",
+    "min": 100,
+    "tss": 91,
+    "done": false,
+    "rest": false
+  },
+  "week": {
+    "start": "2026-12-14",
+    "tss": 38,
+    "tssPlan": null,
+    "min": 60,
+    "minPlan": 708,
+    "days": [
+      {"tss": 38, "plan": null},
+      {"tss": 0, "plan": 91},
+      {"tss": null, "plan": null},
+      {"tss": null, "plan": 122},
+      {"tss": null, "plan": 0},
+      {"tss": null, "plan": null},
+      {"tss": null, "plan": null}
+    ]
+  },
+  "form": {"ctl": 63.1, "atl": 74.1}
+}
