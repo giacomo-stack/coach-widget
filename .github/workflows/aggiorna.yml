@@ -1,0 +1,38 @@
+name: Aggiorna widget
+
+on:
+  schedule:
+    # Ora UTC: ogni 2 ore, 5:17-21:17 in Italia d'inverno, 6:17-22:17 d'estate.
+    - cron: "17 4-20/2 * * *"
+  workflow_dispatch:
+  # I push fatti da questo workflow non lo riavviano.
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna-widget
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 test_aggiorna.py
+      - run: python3 aggiorna.py
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+          INTERVALS_ATHLETE_ID: ${{ secrets.INTERVALS_ATHLETE_ID }}
+      - name: Pubblica
+        run: |
+          git add oggi.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aggiorna oggi.json $(TZ=Europe/Rome date +%F)"
+          git push
