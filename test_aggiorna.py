@@ -37,7 +37,7 @@ ACTIVITIES = [
 WELLNESS = [{"id": "2030-01-01", "ctl": 50.0, "atl": 60.04}, {"id": "2030-01-02", "ctl": 51.26, "atl": 55}]
 
 out = build(TODAY, EVENTS, ACTIVITIES, WELLNESS)
-assert out["today"] == {"date": "2030-01-02", "name": "HIT-8 · 4×8'", "desc": "4×(8' 105% + 4' 50%)",
+assert out["today"] == {"date": "2030-01-02", "name": "4×8'", "desc": "4×(8' 105% + 4' 50%)",
                         "min": 68, "tss": 80, "done": False, "rest": False}, out["today"]
 assert out["week"]["tss"] == 40 and out["week"]["min"] == 60  # la domenica prima non conta
 assert out["week"]["tssPlan"] == 80 and out["week"]["minPlan"] == 68

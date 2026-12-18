@@ -156,7 +156,8 @@ def build(today, events, activities, wellness):
     return {
         "today": {
             "date": now,
-            "name": name and short(name, 40),
+            # Solo il clou: "Sprint D19 · 4x22' 80% FTP" diventa "4x22' 80% FTP".
+            "name": name and short(name.split(" · ", 1)[-1], 40),
             "desc": desc,
             "min": minutes(total(map(planned_seconds, planned))),
             "tss": total(map(planned_load, planned)),
