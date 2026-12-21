@@ -1,23 +1,23 @@
 {
-  "at": "2026-12-20T23:36:09Z",
+  "at": "2026-12-21T21:05:35Z",
   "today": {
     "date": "2026-12-21",
     "name": "Endurance facile 1 h + mobilità/core 60'",
     "desc": "60' liberi",
     "min": 60,
     "tss": null,
-    "done": false,
+    "done": true,
     "rest": false
   },
   "week": {
     "start": "2026-12-21",
-    "tss": 0,
+    "tss": 39,
     "tssPlan": null,
-    "min": 0,
+    "min": 61,
     "minPlan": 690,
     "days": [
       {
-        "tss": 0,
+        "tss": 39,
         "plan": null
       },
       {
@@ -47,8 +47,8 @@
     ]
   },
   "form": {
-    "ctl": 63.5,
-    "atl": 70.0,
+    "ctl": 64.5,
+    "atl": 75.1,
     "days": [
       -10.9,
       -9.9,
@@ -56,12 +56,12 @@
       1.7,
       -10.8,
       -15.6,
-      -6.4
+      -10.7
     ]
   },
   "zones": [
-    77,
-    23,
+    79,
+    21,
     0
   ]
 }
