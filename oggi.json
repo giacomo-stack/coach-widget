@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-21T21:05:35Z",
+  "at": "2026-12-22T11:39:50Z",
   "today": {
-    "date": "2026-12-21",
-    "name": "Endurance facile 1 h + mobilità/core 60'",
-    "desc": "60' liberi",
-    "min": 60,
-    "tss": null,
+    "date": "2026-12-22",
+    "name": "5x30\" all-out + 40' 85% FTP",
+    "desc": "5×(30\" liberi + 4' 50%) + 40' 85%",
+    "min": 90,
+    "tss": 84,
     "done": true,
     "rest": false
   },
   "week": {
     "start": "2026-12-21",
-    "tss": 39,
+    "tss": 138,
     "tssPlan": null,
-    "min": 61,
+    "min": 151,
     "minPlan": 690,
     "days": [
       {
@@ -21,7 +21,7 @@
         "plan": null
       },
       {
-        "tss": null,
+        "tss": 99,
         "plan": 84
       },
       {
@@ -47,21 +47,21 @@
     ]
   },
   "form": {
-    "ctl": 64.5,
-    "atl": 75.1,
+    "ctl": 65.3,
+    "atl": 78.3,
     "days": [
-      -10.9,
       -9.9,
       -5.9,
       1.7,
       -10.8,
       -15.6,
-      -10.7
+      -10.7,
+      -13.1
     ]
   },
   "zones": [
-    79,
-    21,
-    0
+    76,
+    23,
+    1
   ]
 }
