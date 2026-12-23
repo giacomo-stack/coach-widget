@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-23T00:31:10Z",
+  "at": "2026-12-23T19:01:26Z",
   "today": {
     "date": "2026-12-23",
     "name": "Endurance facile 2 h",
     "desc": "120' liberi",
     "min": 120,
     "tss": null,
-    "done": false,
+    "done": true,
     "rest": false
   },
   "week": {
     "start": "2026-12-21",
-    "tss": 138,
+    "tss": 215,
     "tssPlan": null,
-    "min": 151,
+    "min": 272,
     "minPlan": 690,
     "days": [
       {
@@ -25,7 +25,7 @@
         "plan": 84
       },
       {
-        "tss": 0,
+        "tss": 77,
         "plan": null
       },
       {
@@ -47,8 +47,8 @@
     ]
   },
   "form": {
-    "ctl": 63.7,
-    "atl": 67.9,
+    "ctl": 65.5,
+    "atl": 78.1,
     "days": [
       -5.9,
       1.7,
@@ -56,12 +56,12 @@
       -15.6,
       -10.7,
       -13.1,
-      -4.2
+      -12.6
     ]
   },
   "zones": [
-    72,
-    27,
+    77,
+    22,
     1
   ]
 }
