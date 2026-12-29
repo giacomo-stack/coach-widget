@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T19:39:51Z",
+  "at": "2026-12-29T19:45:25Z",
   "today": {
     "date": "2026-12-29",
     "name": "KICKR e Assioma 33'",
@@ -12,7 +12,7 @@
   "week": {
     "start": "2026-12-28",
     "tss": 59,
-    "tssPlan": 299,
+    "tssPlan": 302,
     "min": 143,
     "minPlan": 423,
     "days": [
@@ -26,7 +26,7 @@
       },
       {
         "tss": null,
-        "plan": 63
+        "plan": 66
       },
       {
         "tss": null,
