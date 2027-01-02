@@ -1,19 +1,19 @@
 {
-  "at": "2027-01-01T12:51:46Z",
+  "at": "2027-01-02T11:09:55Z",
   "today": {
-    "date": "2027-01-01",
-    "name": "Riposo",
-    "desc": "Giorno di riposo.",
-    "min": 0,
-    "tss": 0,
-    "done": false,
-    "rest": true
+    "date": "2027-01-02",
+    "name": "Scarico lungo 4h",
+    "desc": "240'",
+    "min": 240,
+    "tss": 175,
+    "done": true,
+    "rest": false
   },
   "week": {
     "start": "2026-12-28",
-    "tss": 122,
+    "tss": 211,
     "tssPlan": 302,
-    "min": 233,
+    "min": 353,
     "minPlan": 423,
     "days": [
       {
@@ -37,7 +37,7 @@
         "plan": 0
       },
       {
-        "tss": null,
+        "tss": 89,
         "plan": 175
       },
       {
@@ -47,16 +47,16 @@
     ]
   },
   "form": {
-    "ctl": 62.3,
-    "atl": 50.4,
+    "ctl": 62.9,
+    "atl": 55.5,
     "days": [
-      -7.7,
       -13.3,
       -8.1,
       -2.3,
       -1.7,
       5.7,
-      11.9
+      11.9,
+      7.4
     ]
   },
   "zones": [
