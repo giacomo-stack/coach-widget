@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T11:09:55Z",
+  "at": "2027-01-02T11:14:21Z",
   "today": {
     "date": "2027-01-02",
     "name": "Scarico lungo 4h",
@@ -12,9 +12,9 @@
   "week": {
     "start": "2026-12-28",
     "tss": 211,
-    "tssPlan": 302,
+    "tssPlan": 397,
     "min": 353,
-    "minPlan": 423,
+    "minPlan": 543,
     "days": [
       {
         "tss": 36,
@@ -42,7 +42,7 @@
       },
       {
         "tss": null,
-        "plan": 36
+        "plan": 131
       }
     ]
   },
